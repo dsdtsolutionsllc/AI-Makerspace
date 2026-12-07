@@ -59,7 +59,7 @@ executing @ file:///home/conda/feedstock_root/build_artifacts/executing_17252144
 fastapi==0.115.0
 fastavro==1.9.7
 fastjsonschema==2.20.0
-filelock==3.16.1
+filelock==4.3.0
 Flask==3.0.3
 flatbuffers==24.3.25
 fonttools==4.54.1
