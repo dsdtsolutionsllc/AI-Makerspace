@@ -2,7 +2,7 @@ fastai==1.0.60
 ffmpeg
 ffmpeg-python
 opencv-python>=3.3.0.10
-Pillow==9.1.0
+Pillow==13.0.0
 --extra-index-url https://download.pytorch.org/whl/cu113
 torch==1.11.0
 torchvision==0.12.0
