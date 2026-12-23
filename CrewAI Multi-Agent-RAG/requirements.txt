@@ -261,7 +261,7 @@ socksio==1.0.0
 sortedcontainers==2.4.0
 soupsieve==2.6
 SQLAlchemy==2.0.35
-sqlparse==0.5.1
+sqlparse==0.6.1
 stack-data @ file:///home/conda/feedstock_root/build_artifacts/stack_data_1669632077133/work
 starlette==0.38.6
 sympy==1.13.3
