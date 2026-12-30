@@ -203,7 +203,7 @@ ptyprocess @ file:///home/conda/feedstock_root/build_artifacts/ptyprocess_160941
 pulsar-client==3.5.0
 pure_eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_1721585709575/work
 py==1.11.0
-pyarrow==17.0.0
+pyarrow==26.0.1
 pyasn1==0.6.1
 pyasn1_modules==0.4.1
 pycparser==2.22
